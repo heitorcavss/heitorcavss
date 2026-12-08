@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About me
 
-I'm a 21-year-old Software Engineering student at a federal university in Goiânia.
+I'm a 21-year-old Software Engineering student at a federal university in Goiânia, currently a researcher at CEIA.
 
 I care about writing code that actually solves problems — whether that's building robust APIs, automating workflows, or exploring how intelligent systems can work in the real world.
 
