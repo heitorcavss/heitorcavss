@@ -1,9 +1,9 @@
 <!-- ========== HEADER ========== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=220&section=header&text=Heitor%20Cabral&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Backend%20Developer%20%C2%B7%20AI%20Enthusiast&descSize=20&descAlignY=60" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=220&section=header&text=Heitor%20Cabral&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Researcher%20%40%20CEIA%20%C2%B7%20AI%20Enthusiast&descSize=20&descAlignY=60" width="100%" alt="Header"/>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Building+AI+Agents+%26+Automations;Always+learning+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Researcher+%40+CEIA;Building+AI+Agents+%26+Automations;Always+learning+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About me
 
-I'm a 21-year-old Software Engineering student at a federal university in Goiânia.
+I'm a 21-year-old Software Engineering student at a federal university in Goiânia, currently a researcher at CEIA.
 
 I care about writing code that actually solves problems — whether that's building robust APIs, automating workflows, or exploring how intelligent systems can work in the real world.
 
