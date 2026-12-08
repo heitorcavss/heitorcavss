@@ -1,5 +1,5 @@
 <!-- ========== HEADER ========== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=220&section=header&text=Heitor%20Cabral&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Backend%20Developer%20%C2%B7%20AI%20Enthusiast&descSize=20&descAlignY=60" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=220&section=header&text=Heitor%20Cabral&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Researcher%20%40%20CEIA%20%C2%B7%20AI%20Enthusiast&descSize=20&descAlignY=60" width="100%" alt="Header"/>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
